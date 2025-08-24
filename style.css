@@ -1,0 +1,102 @@
+     body {
+        font-family: Arial, sans-serif;
+        background: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        margin: 0;
+        padding: 40px 10px;
+    }
+
+    .todo-container {
+        background: #ffffff;
+        padding: 20px;
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    #todo {
+        width: 70%;
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        outline: none;
+        margin-bottom: 15px;
+    }
+
+    #add-btn, #update-btn {
+        padding: 10px 15px;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-left: 5px;
+        transition: 0.3s;
+    }
+
+    #add-btn {
+        background-color: #28a745;
+        color: #fff;
+    }
+    #add-btn:hover {
+        background-color: #218838;
+    }
+
+    #update-btn {
+        background-color: #007bff;
+        color: #fff;
+    }
+    #update-btn:hover {
+        background-color: #0069d9;
+    }
+
+    #todo-list {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    #todo-list li {
+        background: #f9f9f9;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #todo-list li button {
+        padding: 5px 10px;
+        border: none;
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+        margin-left: 5px;
+        transition: 0.3s;
+    }
+
+    #todo-list li button:nth-child(1) {
+        background-color: #dc3545;
+        color: white;
+    }
+    #todo-list li button:nth-child(1):hover {
+        background-color: #b02a37;
+    }
+
+    #todo-list li button:nth-child(2) {
+        background-color: #ffc107;
+        color: #000;
+    }
+    #todo-list li button:nth-child(2):hover {
+        background-color: #e0a800;
+    }
